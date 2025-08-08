@@ -9,7 +9,7 @@
    <property name="name" value="Deekshi"></property>
     </bean>
    <bean id="collegeBean" class="com.tnsif.springcoreexample.College">
-   <property name="student" ref="studentBeam"></property>
+   <property name="student" ref="studentBean"></property>
    
    </bean>
           

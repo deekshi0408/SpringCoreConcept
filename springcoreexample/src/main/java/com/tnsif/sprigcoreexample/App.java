@@ -9,7 +9,7 @@ public class App {
     
 	  //It is the IOC container
 	  //It reads and manages the beans
-    ApplicationContext context=new ClassPathXmlApplicationContext("applicationContext.xml");
+    ApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");
     College college = (College)context.getBean("collegeBean");
    
     college.show();
